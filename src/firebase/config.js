@@ -2,19 +2,15 @@ import { initializeApp } from "firebase/app";
 import { getAuth, connectAuthEmulator } from "firebase/auth";
 import { getFirestore, connectFirestoreEmulator } from "firebase/firestore/lite";
 
-/* -------------------------------------------------------------------------- */
-/*  Pegá acá el objeto que te da Firebase en:                                  */
-/*  Configuración del proyecto → Tus apps → App web → firebaseConfig           */
-/*  (estas claves son públicas por diseño, pueden estar en el repo)           */
-/* -------------------------------------------------------------------------- */
 const firebaseConfig = {
-  apiKey: "PEGAR_ACA",
-  authDomain: "PEGAR_ACA",
-  projectId: "PEGAR_ACA",
-  storageBucket: "PEGAR_ACA",
-  messagingSenderId: "PEGAR_ACA",
-  appId: "PEGAR_ACA",
-};
+    apiKey: "AIzaSyBMf4G1I1gzxsVZu03qSZvwqpZPV0U1PGA",
+    authDomain: "el-pique-26.firebaseapp.com",
+    projectId: "el-pique-26",
+    storageBucket: "el-pique-26.firebasestorage.app",
+    messagingSenderId: "106613451827",
+    appId: "1:106613451827:web:fad8f0a3b1ca7f23094746",
+    measurementId: "G-KX79D31NVG"
+  };
 
 //Permite saber si todavía falta pegar la configuración
 export const isFirebaseConfigured = firebaseConfig.apiKey !== "PEGAR_ACA";
