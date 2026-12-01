@@ -37,27 +37,6 @@ Tienda online de artículos de pesca hecha con **React + Vite**. Tiene catálogo
 | `/admin` | Panel de gestión de productos | Privado |
 | `/admin/nuevo` y `/admin/editar/:id` | Formulario de producto | Privado |
 
-## Instalación y ejecución local
-
-Requisitos: [Node.js](https://nodejs.org) 20 o superior.
-
-1. Clonar el repositorio e instalar las dependencias:
-
-   ```bash
-   git clone <url-del-repositorio>
-   cd <carpeta-del-proyecto>
-   npm install
-   ```
-
-2. Configurar Firebase (ver la sección siguiente).
-
-3. Levantar el servidor de desarrollo:
-
-   ```bash
-   npm run dev
-   ```
-
-   La app queda disponible en `http://localhost:5173`.
 
 Otros comandos:
 
@@ -67,14 +46,6 @@ Otros comandos:
 | `npm run preview` | Sirve la versión de producción para probarla |
 | `npm run lint` | Revisa el código con ESLint |
 
-## Configuración de Firebase
-
-1. Crear un proyecto en [console.firebase.google.com](https://console.firebase.google.com).
-2. En **Authentication → Método de acceso**, activar **Correo electrónico/contraseña**.
-3. En **Firestore Database**, crear la base de datos y, en la pestaña **Reglas**, pegar el contenido del archivo `firestore.rules` de este repositorio.
-4. En **Configuración del proyecto → Tus apps**, registrar una app web y copiar el objeto `firebaseConfig`.
-5. Pegar esos datos en `src/firebase/config.js`.
-6. Iniciar la app, crear una cuenta en `/registro`, entrar a `/admin` y tocar **Cargar catálogo inicial** para subir los productos de `public/data/productos.json`.
 
 ## Estructura del proyecto
 
@@ -103,3 +74,4 @@ src/
 ## Deploy
 
 El proyecto está listo para publicarse en Vercel o Netlify. El archivo `vercel.json` (y `public/_redirects` para Netlify) permite recargar cualquier ruta sin obtener un error 404.
+
