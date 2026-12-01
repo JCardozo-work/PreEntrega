@@ -75,3 +75,5 @@ src/
 
 El proyecto está listo para publicarse en Vercel o Netlify. El archivo `vercel.json` (y `public/_redirects` para Netlify) permite recargar cualquier ruta sin obtener un error 404.
 
+## Usuario de prueba / Contraseña de prueba
+"admin@admin.com / admin123".
