@@ -38,15 +38,6 @@ Tienda online de artículos de pesca hecha con **React + Vite**. Tiene catálogo
 | `/admin/nuevo` y `/admin/editar/:id` | Formulario de producto | Privado |
 
 
-Otros comandos:
-
-| Comando | Qué hace |
-|---|---|
-| `npm run build` | Genera la versión de producción en `dist/` |
-| `npm run preview` | Sirve la versión de producción para probarla |
-| `npm run lint` | Revisa el código con ESLint |
-
-
 ## Estructura del proyecto
 
 ```
