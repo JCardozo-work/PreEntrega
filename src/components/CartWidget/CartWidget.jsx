@@ -1,26 +1,48 @@
 import { Link } from "react-router-dom";
-import { useCart } from "../../context/CartContext";
-import "./CartWidget.css";
+import styled from "styled-components";
+import { FaShoppingCart } from "react-icons/fa";
+import { useCarrito } from "../../context/CarritoContext";
+
+const Widget = styled(Link)`
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  border: 2px solid ${({ theme }) => theme.colors.bg};
+  border-radius: 999px;
+  color: ${({ theme }) => theme.colors.bg};
+  transition: background 0.2s, color 0.2s;
+
+  @media (hover: hover) {
+    &:hover {
+      background: ${({ theme }) => theme.colors.bg};
+      color: ${({ theme }) => theme.colors.ink};
+    }
+  }
+`;
+
+const Count = styled.span`
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 999px;
+  background: ${({ theme }) => theme.colors.primary};
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+`;
 
 export const CartWidget = () => {
-  const { getTotalItems } = useCart();
+  const { getTotalItems } = useCarrito();
   const totalItems = getTotalItems();
 
   return (
-    <Link className="cart-widget" to={"/carrito"} aria-label={`Carrito: ${totalItems} productos`}>
-      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-        <path
-          d="M3 4h2l2.4 10.2a1.5 1.5 0 0 0 1.5 1.1h8.6a1.5 1.5 0 0 0 1.5-1.1L21 7H6.2"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <circle cx="9.5" cy="19.5" r="1.5" fill="currentColor" />
-        <circle cx="17" cy="19.5" r="1.5" fill="currentColor" />
-      </svg>
-      <span className="cart-count">{totalItems}</span>
-    </Link>
+    <Widget to={"/carrito"} aria-label={`Carrito: ${totalItems} productos`}>
+      <FaShoppingCart aria-hidden="true" />
+      <Count className="cart-count">{totalItems}</Count>
+    </Widget>
   );
 };

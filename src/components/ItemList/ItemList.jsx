@@ -1,19 +1,21 @@
-import { Item } from "../Item/Item";
+import { Col, Row } from "react-bootstrap";
 import { Link } from "react-router-dom";
-import "./ItemList.css";
+import { Item } from "../Item/Item";
 
 export const ItemList = ({ products }) => {
   if (!products.length) {
-    return <p className="status">No hay productos en esta categoría.</p>;
+    return <p className="text-center text-secondary py-5">No encontramos productos.</p>;
   }
 
   return (
-    <div className="products-container">
+    <Row xs={1} sm={2} lg={3} xl={4} className="g-4">
       {products.map((product) => (
-        <Link to={`/producto/${product.id}`} key={product.id}>
-          <Item {...product} />
-        </Link>
+        <Col key={product.id}>
+          <Link to={`/producto/${product.id}`} className="d-block h-100">
+            <Item {...product} />
+          </Link>
+        </Col>
       ))}
-    </div>
+    </Row>
   );
 };

@@ -1,6 +1,5 @@
 [
   {
-    "id": 1,
     "name": "Caña Telescópica Paraná 3,60 m",
     "description": "Caña telescópica de fibra de carbono, 6 tramos, acción media. Entra en la mochila y rinde tanto en variada de costa como embarcado en el río.",
     "price": 68900,
@@ -8,7 +7,6 @@
     "category": "canas"
   },
   {
-    "id": 2,
     "name": "Caña de Spinning Delta 2,10 m",
     "description": "Dos tramos, grafito IM7, acción rápida y mango de corcho. Pensada para lanzar señuelos de 7 a 21 g buscando tarariras y dorados.",
     "price": 84500,
@@ -16,7 +14,27 @@
     "category": "canas"
   },
   {
-    "id": 3,
+    "name": "Caña Baitcast Dorado 1,95 m",
+    "description": "Caña para rotativo de un tramo, acción extra rápida y pasahilos de titanio. Potencia de sobra para pelear dorados grandes en el Paraná.",
+    "price": 112000,
+    "image": "/img/pesca/cana-baitcast.svg",
+    "category": "canas"
+  },
+  {
+    "name": "Caña Variada Costa 4,20 m",
+    "description": "Caña de costa en tres tramos, ideal para variada en el Río de la Plata. Puntera sensible que marca hasta el pique más tímido.",
+    "price": 59900,
+    "image": "/img/pesca/cana-variada.svg",
+    "category": "canas"
+  },
+  {
+    "name": "Caña Pejerreyera Laguna 3,00 m",
+    "description": "Caña liviana de acción lenta, hecha para trabajar boyas en laguna. Mango de goma EVA y portarreel a rosca.",
+    "price": 47500,
+    "image": "/img/pesca/cana-pejerreyera.svg",
+    "category": "canas"
+  },
+  {
     "name": "Reel Frontal Surubí 4000",
     "description": "Reel frontal con 5 rulemanes, freno delantero de carbono y carretel de aluminio. Carga 200 m de nylon 0,35. Manija reversible.",
     "price": 97000,
@@ -24,7 +42,6 @@
     "category": "reels"
   },
   {
-    "id": 4,
     "name": "Reel Rotativo Dorado Pro",
     "description": "Rotativo de perfil bajo con freno magnético de 10 posiciones y relación 7.1:1. Recupera rápido y aguanta las corridas más largas.",
     "price": 132000,
@@ -32,7 +49,27 @@
     "category": "reels"
   },
   {
-    "id": 5,
+    "name": "Reel Frontal Liviano 2000",
+    "description": "Reel chico de 3 rulemanes para pejerrey y variada liviana. Pesa 230 g y trae carretel de repuesto.",
+    "price": 64500,
+    "image": "/img/pesca/reel-frontal-2000.svg",
+    "category": "reels"
+  },
+  {
+    "name": "Reel Frontal Mar 6000",
+    "description": "Reel de cuerpo sellado contra el agua salada, freno de 12 kg y carretel profundo. Para pesca de costa en el mar.",
+    "price": 118000,
+    "image": "/img/pesca/reel-frontal-6000.svg",
+    "category": "reels"
+  },
+  {
+    "name": "Reel Rotativo Redondo 300",
+    "description": "Rotativo redondo clásico con estructura de aluminio maquinado. Mucha capacidad de línea para surubí y pesca embarcada.",
+    "price": 145000,
+    "image": "/img/pesca/reel-rotativo-redondo.svg",
+    "category": "reels"
+  },
+  {
     "name": "Cuchara Ondulante N°3",
     "description": "Cuchara ondulante de 14 g con baño plateado y anzuelo triple reforzado. Un clásico que no falla para dorado y trucha.",
     "price": 7800,
@@ -40,7 +77,6 @@
     "category": "senuelos"
   },
   {
-    "id": 6,
     "name": "Paseante Tararira 9 cm",
     "description": "Señuelo de superficie de 9 cm y 12 g con acción zigzag y sonajero interno. Para trabajarlo entre los juncos al amanecer.",
     "price": 11200,
@@ -48,7 +84,27 @@
     "category": "senuelos"
   },
   {
-    "id": 7,
+    "name": "Cuchara Ondulante Dorada N°4",
+    "description": "Versión dorada de 21 g, más pesada para lanzar lejos y trabajar en correntada. La preferida para aguas turbias.",
+    "price": 8600,
+    "image": "/img/pesca/cuchara-dorada.svg",
+    "category": "senuelos"
+  },
+  {
+    "name": "Minnow Dorado 12 cm",
+    "description": "Señuelo de media agua con paleta larga, nada entre 1 y 2 metros. Colores que imitan a la mojarra.",
+    "price": 14900,
+    "image": "/img/pesca/minnow-dorado.svg",
+    "category": "senuelos"
+  },
+  {
+    "name": "Jig Cabeza Plomada x5",
+    "description": "Pack de cinco jigs de 10 g con pelo sintético. Se trabajan pegados al fondo, a los saltos, para pescar lo que esté abajo.",
+    "price": 9800,
+    "image": "/img/pesca/jig-cabeza-plomada.svg",
+    "category": "senuelos"
+  },
+  {
     "name": "Caja de Pesca 3 Bandejas",
     "description": "Caja rígida con tres bandejas desplegables, divisores móviles y cierre de seguridad. Todo el equipo ordenado y a mano.",
     "price": 39900,
@@ -56,11 +112,31 @@
     "category": "accesorios"
   },
   {
-    "id": 8,
     "name": "Boyas Pejerreyeras x3",
     "description": "Set de tres boyas de madera balsa pintadas a mano, alta visibilidad. Las compañeras de siempre para el pejerrey de laguna.",
     "price": 6500,
     "image": "/img/pesca/boyas-pejerreyeras.svg",
+    "category": "accesorios"
+  },
+  {
+    "name": "Nylon Monofilamento 0,35 mm",
+    "description": "Bobina de 300 m de nylon cristal con buena resistencia a la abrasión. Línea de todo uso para río y laguna.",
+    "price": 5400,
+    "image": "/img/pesca/nylon-035.svg",
+    "category": "accesorios"
+  },
+  {
+    "name": "Anzuelos Surtidos x50",
+    "description": "Caja de 50 anzuelos de acero al carbono en cinco medidas, del 1 al 6/0. Puntas químicamente afiladas.",
+    "price": 4200,
+    "image": "/img/pesca/anzuelos-surtidos.svg",
+    "category": "accesorios"
+  },
+  {
+    "name": "Mediomundo Plegable 60 cm",
+    "description": "Copo de 60 cm con red de goma que no lastima al pez ni engancha los anzuelos. Mango telescópico de aluminio.",
+    "price": 28700,
+    "image": "/img/pesca/mediomundo.svg",
     "category": "accesorios"
   }
 ]

@@ -1,11 +1,11 @@
-import { useCart } from "../../context/CartContext";
+import { useCarrito } from "../../context/CarritoContext";
 import { CartItem } from "./CartItem";
 
 export const CartList = () => {
-  const { cart } = useCart();
+  const { cart } = useCarrito();
 
   return (
-    <div className="cart-items-container">
+    <div className="d-grid gap-3">
       {cart.map((element) => (
         <CartItem item={element} key={element.id} />
       ))}

@@ -8,4 +8,4 @@ export const CATEGORIES = [
 export const getCategoryLabel = (slug) =>
   CATEGORIES.find((category) => category.slug === slug)?.label ?? slug;
 
-export const formatPrice = (price) => `$${price.toLocaleString("es-AR")}`;
+export const formatPrice = (price) => `$${Number(price).toLocaleString("es-AR")}`;
